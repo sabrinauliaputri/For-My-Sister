@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lily Queen's Day 🎀</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+font-family: Arial, sans-serif;
+background: linear-gradient(to bottom, #fffaf8, #fdeff4);
+text-align:center;
+color:#5c4b52;
+overflow-x:hidden;
+}
+
+/* dekor jatuh */
+.fall{
+position:fixed;
+top:-60px;
+font-size:22px;
+animation:fall linear infinite;
+opacity:0.8;
+z-index:1;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-50px) rotate(0deg);
+opacity:0.8;
+}
+100%{
+transform:translateY(110vh) rotate(360deg);
+opacity:0.15;
+}
+}
+
+.container{
+max-width:720px;
+margin:auto;
+padding:30px 20px;
+position:relative;
+z-index:2;
+}
+
+.card{
+background:rgba(255,255,255,0.92);
+padding:28px;
+border-radius:26px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+margin-bottom:24px;
+}
+
+h1{
+font-size:38px;
+margin-bottom:10px;
+color:#d78ca8;
+}
+
+h2{
+color:#c67b98;
+}
+
+p{
+font-size:18px;
+line-height:1.8;
+}
+
+button{
+padding:14px 22px;
+border:none;
+border-radius:16px;
+background:#efb6c8;
+color:white;
+font-size:16px;
+cursor:pointer;
+margin:8px;
+}
+
+button:hover{
+opacity:0.9;
+}
+
+audio{
+width:90%;
+margin-top:10px;
+}
+
+.footer{
+font-size:14px;
+color:#8a7a80;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- dekor jatuh -->
+<div class="fall" style="left:5%; animation-duration:8s;">🌸</div>
+<div class="fall" style="left:14%; animation-duration:11s;">🐾</div>
+<div class="fall" style="left:23%; animation-duration:9s;">✨</div>
+<div class="fall" style="left:34%; animation-duration:12s;">🌷</div>
+<div class="fall" style="left:46%; animation-duration:8s;">🐾</div>
+<div class="fall" style="left:58%; animation-duration:10s;">🌸</div>
+<div class="fall" style="left:70%; animation-duration:13s;">✨</div>
+<div class="fall" style="left:82%; animation-duration:9s;">🌷</div>
+<div class="fall" style="left:93%; animation-duration:11s;">🐾</div>
+
+<div class="container">
+
+<div class="card">
+<h1>Happy 21st Birthday, Mbak Hani 🎊</h1>
+
+<p>for someone lovely, graceful,  
+and impossible not to adore 💐</p>
+</div>
+
+<div class="card">
+<h2>About You 🌸</h2>
+
+<p>
+Soft pink energy.<br>
+Cat approved.<br>
+Pretty by nature.<br>
+Main character by aura.
+</p>
+</div>
+
+<div class="card">
+<h2>Truth About Hani 🫶</h2>
+
+<p>
+You make things warmer.<br>
+You make people comfortable.<br>
+And somehow... always look pretty doing it.
+</p>
+</div>
+
+<div class="card">
+<h2>Play This 🎵</h2>
+
+<audio controls>
+<source src="song1.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+<div class="card">
+<h2>Princess Buttons 👑</h2>
+
+<button onclick="alert('Correct. You are pretty.')">
+Need Validation
+</button>
+
+<button onclick="alert('Semoga hari ini kamu yang ditraktir 😌')">
+Need Food
+</button>
+
+<button onclick="alert('Tetap jadi manusia yang lovable 🤍')">
+Need Love
+</button>
+
+</div>
+
+<div class="card">
+<h2>From Me 🤍</h2>
+
+<p>
+Seneng banget tumbuh besar bareng kamu.<br>
+Bukan cuma sepupu.<br>
+You are one of my forever people.
+My home.
+</p>
+</div>
+
+<div class="card">
+<h2>A Little Wish 🌷</h2>
+
+<p>
+Stay soft.<br>
+Stay bright.<br>
+Stay loved.<br>
+Stay Hani.
+</p>
+</div>
+
+<div class="footer">
+Made with love by Sabrina 🎀
+</div>
+
+</div>
+
+</body>
+</html>
